@@ -1,0 +1,21 @@
+[
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setlowpower","WFWorkflowActionParameters":{"WFLowPowerMode":1}},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.openurls","WFWorkflowActionParameters":{"WFURLs":["prefs:root=Privacy&path=LOCATION"]}},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.openurls","WFWorkflowActionParameters":{"WFURLs":["prefs:root=Privacy&path=MICROPHONE","prefs:root=Privacy&path=CAMERA","prefs:root=Privacy&path=CONTACTS"]}},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.shownotification","WFNotificationText":"Location OFF. All cloud perms revoked. Find My blinded."},
+  {"WFWorkflowActionIdentifiern":"is.workflow.actions.setvariable","WFVariableName":"CycleCount","WFInput":{"Type":"Number","Value":0}},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.if","WFInput":{"WFVariableName":"CycleCount"},"WFOperator":1,"WFValue":5},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setbluetooth","WFBluetoothState":0},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setwifi","WFWiFiState":0},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setcellularplan","WFCellularPlan":"$(Spectrum)","WFCellularPlanState":0},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setairplanemode","WFAirplaneMode":1},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.wait","WFSeconds":420},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setairplanemode","WFAirplaneMode":0},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setcellularplan","WFCellularPlan":"$(Spectrum)","WFCellularPlanState":1},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setwifi","WFWiFiState":1},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.setbluetooth","WFBluetoothState":1},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.math","WFVariableName":"CycleCount","WFMathOperation":0,"InputA":{"WFVariableName":"CycleCount"},"InputB":1},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.runshortcut","WFShortcut":{"WFWorkflowName":"Evan Cycle"}},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.stopandrespond","WFStopReason":"5x blackouts done. Location/cloud ties severed."},
+  {"WFWorkflowActionIdentifier":"is.workflow.actions.shownotification","WFNotificationText":"Network Cycle: GPS deadbeef.."}
+]
